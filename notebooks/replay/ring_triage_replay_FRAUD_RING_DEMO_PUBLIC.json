@@ -1,0 +1,1602 @@
+{
+  "bare|TX-0000001234|TX-0000046484|TX-0000036957|TX-0000003113": {
+    "choice": "needs_review",
+    "margin": 0.26,
+    "urgency": null,
+    "ms": 232,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000000750|TX-0000007380|TX-0000007903|TX-0000044702": {
+    "choice": "likely_ring",
+    "margin": 0.21999999999999997,
+    "urgency": null,
+    "ms": 238,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000000819|TX-0000049722|TX-0000024598|TX-0000049246": {
+    "choice": "needs_review",
+    "margin": 0.17999999999999994,
+    "urgency": null,
+    "ms": 241,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000001498|TX-0000048850|TX-0000031575|TX-0000040157": {
+    "choice": "likely_ring",
+    "margin": 0.030000000000000027,
+    "urgency": null,
+    "ms": 241,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000004249|TX-0000004347|TX-0000045963": {
+    "choice": "likely_ring",
+    "margin": 0.09000000000000002,
+    "urgency": null,
+    "ms": 169,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000002244|TX-0000005038|TX-0000038987": {
+    "choice": "likely_ring",
+    "margin": 0.34,
+    "urgency": null,
+    "ms": 176,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000004287|TX-0000048315|TX-0000002639|TX-0000021649": {
+    "choice": "needs_review",
+    "margin": 0.37,
+    "urgency": null,
+    "ms": 169,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000004323|TX-0000006040|TX-0000032187|TX-0000026387": {
+    "choice": "needs_review",
+    "margin": 0.31,
+    "urgency": null,
+    "ms": 179,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000004850|TX-0000047323|TX-0000028644|TX-0000008404": {
+    "choice": "likely_ring",
+    "margin": 0.26,
+    "urgency": null,
+    "ms": 147,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000006349|TX-0000030025|TX-0000050070|TX-0000017591": {
+    "choice": "likely_ring",
+    "margin": 0.19999999999999996,
+    "urgency": null,
+    "ms": 148,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000006738|TX-0000032160|TX-0000002518": {
+    "choice": "likely_ring",
+    "margin": 0.12000000000000005,
+    "urgency": null,
+    "ms": 157,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000007744|TX-0000049684|TX-0000014396|TX-0000050245": {
+    "choice": "needs_review",
+    "margin": 0.24,
+    "urgency": null,
+    "ms": 171,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000008557|TX-0000016326|TX-0000004441": {
+    "choice": "needs_review",
+    "margin": 0.35000000000000003,
+    "urgency": null,
+    "ms": 123,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000008223|TX-0000001419|TX-0000034467|TX-0000014264": {
+    "choice": "needs_review",
+    "margin": 0.22999999999999998,
+    "urgency": null,
+    "ms": 152,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000008490|TX-0000040628|TX-0000039027|TX-0000046150": {
+    "choice": "needs_review",
+    "margin": 0.15999999999999998,
+    "urgency": null,
+    "ms": 191,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000009217|TX-0000027956|TX-0000028902|TX-0000002824": {
+    "choice": "needs_review",
+    "margin": 0.49,
+    "urgency": null,
+    "ms": 166,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000009496|TX-0000035014|TX-0000030142": {
+    "choice": "needs_review",
+    "margin": 0.12,
+    "urgency": null,
+    "ms": 162,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000009843|TX-0000030134|TX-0000024477|TX-0000023696": {
+    "choice": "needs_review",
+    "margin": 0.09000000000000002,
+    "urgency": null,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000010986|TX-0000017266|TX-0000014390|TX-0000015327": {
+    "choice": "needs_review",
+    "margin": 0.32,
+    "urgency": null,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000011541|TX-0000047774|TX-0000047152": {
+    "choice": "needs_review",
+    "margin": 0.21999999999999997,
+    "urgency": null,
+    "ms": 160,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000012194|TX-0000026048|TX-0000035938|TX-0000044402": {
+    "choice": "likely_ring",
+    "margin": 0.09000000000000002,
+    "urgency": null,
+    "ms": 148,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000012535|TX-0000017282|TX-0000024783|TX-0000022759": {
+    "choice": "likely_ring",
+    "margin": 0.08000000000000002,
+    "urgency": null,
+    "ms": 144,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000013988|TX-0000024460|TX-0000020282|TX-0000011428": {
+    "choice": "likely_ring",
+    "margin": 0.24,
+    "urgency": null,
+    "ms": 143,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000013105|TX-0000008139|TX-0000024942|TX-0000009616": {
+    "choice": "likely_ring",
+    "margin": 0.08000000000000002,
+    "urgency": null,
+    "ms": 174,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000014029|TX-0000003689|TX-0000008704": {
+    "choice": "likely_ring",
+    "margin": 0.25,
+    "urgency": null,
+    "ms": 137,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000014089|TX-0000040384|TX-0000011453|TX-0000008219": {
+    "choice": "needs_review",
+    "margin": 0.33,
+    "urgency": null,
+    "ms": 147,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000014178|TX-0000030844|TX-0000050029": {
+    "choice": "likely_ring",
+    "margin": 0.08000000000000002,
+    "urgency": null,
+    "ms": 140,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000014568|TX-0000037343|TX-0000046145|TX-0000042074": {
+    "choice": "likely_ring",
+    "margin": 0.06,
+    "urgency": null,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000014663|TX-0000026017|TX-0000000329|TX-0000004195": {
+    "choice": "needs_review",
+    "margin": 0.12000000000000005,
+    "urgency": null,
+    "ms": 130,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000014712|TX-0000001338|TX-0000015412|TX-0000016274": {
+    "choice": "needs_review",
+    "margin": 0.10000000000000003,
+    "urgency": null,
+    "ms": 148,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000017003|TX-0000027576|TX-0000026061|TX-0000026570": {
+    "choice": "needs_review",
+    "margin": 0.49,
+    "urgency": null,
+    "ms": 117,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000017350|TX-0000030640|TX-0000030013|TX-0000015273": {
+    "choice": "likely_ring",
+    "margin": 0.03999999999999998,
+    "urgency": null,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000017406|TX-0000038620|TX-0000024574|TX-0000009554": {
+    "choice": "likely_ring",
+    "margin": 0.35000000000000003,
+    "urgency": null,
+    "ms": 155,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000017798|TX-0000047867|TX-0000006904": {
+    "choice": "likely_ring",
+    "margin": 0.12,
+    "urgency": null,
+    "ms": 146,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000017861|TX-0000008441|TX-0000047081": {
+    "choice": "likely_ring",
+    "margin": 0.5,
+    "urgency": null,
+    "ms": 147,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000018135|TX-0000033518|TX-0000013105|TX-0000020588": {
+    "choice": "needs_review",
+    "margin": 0.3,
+    "urgency": null,
+    "ms": 157,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000019076|TX-0000040804|TX-0000023683|TX-0000025574": {
+    "choice": "likely_ring",
+    "margin": 0.37000000000000005,
+    "urgency": null,
+    "ms": 146,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000018206|TX-0000019005|TX-0000041450|TX-0000018846": {
+    "choice": "needs_review",
+    "margin": 0.4099999999999999,
+    "urgency": null,
+    "ms": 174,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000020235|TX-0000048274|TX-0000026101|TX-0000020166": {
+    "choice": "needs_review",
+    "margin": 0.17999999999999994,
+    "urgency": null,
+    "ms": 137,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000020665|TX-0000040064|TX-0000050260|TX-0000033652": {
+    "choice": "likely_ring",
+    "margin": 0.24,
+    "urgency": null,
+    "ms": 152,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000020712|TX-0000025337|TX-0000033213|TX-0000049080": {
+    "choice": "likely_ring",
+    "margin": 0.04999999999999999,
+    "urgency": null,
+    "ms": 141,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000021877|TX-0000020878|TX-0000041287": {
+    "choice": "needs_review",
+    "margin": 0.24,
+    "urgency": null,
+    "ms": 142,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000021037|TX-0000042334|TX-0000048402|TX-0000014583": {
+    "choice": "likely_ring",
+    "margin": 0.010000000000000009,
+    "urgency": null,
+    "ms": 152,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000021969|TX-0000048396|TX-0000004423": {
+    "choice": "needs_review",
+    "margin": 0.4,
+    "urgency": null,
+    "ms": 146,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000022101|TX-0000016319|TX-0000006031|TX-0000032994": {
+    "choice": "needs_review",
+    "margin": 0.24,
+    "urgency": null,
+    "ms": 134,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000022255|TX-0000029095|TX-0000041637|TX-0000004223": {
+    "choice": "needs_review",
+    "margin": 0.24,
+    "urgency": null,
+    "ms": 138,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000022125|TX-0000025595|TX-0000033069": {
+    "choice": "needs_review",
+    "margin": 0.53,
+    "urgency": null,
+    "ms": 144,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000022636|TX-0000016368|TX-0000013153|TX-0000014085": {
+    "choice": "needs_review",
+    "margin": 0.27,
+    "urgency": null,
+    "ms": 139,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000023388|TX-0000012843|TX-0000044797": {
+    "choice": "needs_review",
+    "margin": 0.51,
+    "urgency": null,
+    "ms": 140,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000025985|TX-0000046128|TX-0000023229|TX-0000034067": {
+    "choice": "likely_ring",
+    "margin": 0.17999999999999994,
+    "urgency": null,
+    "ms": 147,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000024111|TX-0000031620|TX-0000043886|TX-0000006182": {
+    "choice": "needs_review",
+    "margin": 0.27,
+    "urgency": null,
+    "ms": 161,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000026192|TX-0000010630|TX-0000004892|TX-0000022688": {
+    "choice": "needs_review",
+    "margin": 0.32,
+    "urgency": null,
+    "ms": 158,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000026091|TX-0000044504|TX-0000043189|TX-0000030074": {
+    "choice": "likely_ring",
+    "margin": 0.35000000000000003,
+    "urgency": null,
+    "ms": 199,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000026186|TX-0000023229|TX-0000002971|TX-0000043377": {
+    "choice": "needs_review",
+    "margin": 0.16999999999999993,
+    "urgency": null,
+    "ms": 193,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000026217|TX-0000036444|TX-0000018682|TX-0000010742": {
+    "choice": "likely_ring",
+    "margin": 0.04999999999999999,
+    "urgency": null,
+    "ms": 160,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000026354|TX-0000001231|TX-0000002536|TX-0000034170": {
+    "choice": "needs_review",
+    "margin": 0.10000000000000003,
+    "urgency": null,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000029066|TX-0000014264|TX-0000032205|TX-0000014248": {
+    "choice": "needs_review",
+    "margin": 0.18999999999999995,
+    "urgency": null,
+    "ms": 141,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000027932|TX-0000048098|TX-0000037862": {
+    "choice": "needs_review",
+    "margin": 0.45999999999999996,
+    "urgency": null,
+    "ms": 160,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000026969|TX-0000046018|TX-0000002971|TX-0000043375": {
+    "choice": "needs_review",
+    "margin": 0.43999999999999995,
+    "urgency": null,
+    "ms": 200,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000030069|TX-0000003996|TX-0000011527|TX-0000038881": {
+    "choice": "needs_review",
+    "margin": 0.22999999999999998,
+    "urgency": null,
+    "ms": 133,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000030249|TX-0000017615|TX-0000002847": {
+    "choice": "likely_ring",
+    "margin": 0.26,
+    "urgency": null,
+    "ms": 161,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000029569|TX-0000013417|TX-0000020407|TX-0000037865": {
+    "choice": "needs_review",
+    "margin": 0.35000000000000003,
+    "urgency": null,
+    "ms": 172,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000030409|TX-0000013856|TX-0000013007|TX-0000013990": {
+    "choice": "needs_review",
+    "margin": 0.25999999999999995,
+    "urgency": null,
+    "ms": 162,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000030804|TX-0000038623|TX-0000035133|TX-0000022830": {
+    "choice": "likely_ring",
+    "margin": 0.019999999999999962,
+    "urgency": null,
+    "ms": 155,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000031653|TX-0000045388|TX-0000046923|TX-0000010875": {
+    "choice": "likely_ring",
+    "margin": 0.17999999999999994,
+    "urgency": null,
+    "ms": 149,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000032180|TX-0000045564|TX-0000019616|TX-0000025051": {
+    "choice": "needs_review",
+    "margin": 0.25,
+    "urgency": null,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000032445|TX-0000014385|TX-0000008455": {
+    "choice": "likely_ring",
+    "margin": 0.29000000000000004,
+    "urgency": null,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000033889|TX-0000038906|TX-0000000835|TX-0000000748": {
+    "choice": "likely_ring",
+    "margin": 0.52,
+    "urgency": null,
+    "ms": 132,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000034454|TX-0000016107|TX-0000017700|TX-0000015725": {
+    "choice": "needs_review",
+    "margin": 0.4099999999999999,
+    "urgency": null,
+    "ms": 134,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000036423|TX-0000042036|TX-0000035104|TX-0000012785": {
+    "choice": "likely_ring",
+    "margin": 0.35000000000000003,
+    "urgency": null,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000037343|TX-0000031817|TX-0000012610": {
+    "choice": "needs_review",
+    "margin": 0.06,
+    "urgency": null,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000037482|TX-0000028870|TX-0000034622|TX-0000004051": {
+    "choice": "needs_review",
+    "margin": 0.41999999999999993,
+    "urgency": null,
+    "ms": 139,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000037943|TX-0000015412|TX-0000016274": {
+    "choice": "needs_review",
+    "margin": 0.09000000000000002,
+    "urgency": null,
+    "ms": 147,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000038780|TX-0000043815|TX-0000043671|TX-0000037708": {
+    "choice": "needs_review",
+    "margin": 0.53,
+    "urgency": null,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000038780|TX-0000048320|TX-0000011460|TX-0000023326": {
+    "choice": "likely_ring",
+    "margin": 0.53,
+    "urgency": null,
+    "ms": 138,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000038899|TX-0000015632|TX-0000011106|TX-0000044493": {
+    "choice": "needs_review",
+    "margin": 0.33,
+    "urgency": null,
+    "ms": 132,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000039059|TX-0000012196|TX-0000048900|TX-0000036483": {
+    "choice": "needs_review",
+    "margin": 0.19999999999999996,
+    "urgency": null,
+    "ms": 129,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000039654|TX-0000046187|TX-0000034725|TX-0000000123": {
+    "choice": "needs_review",
+    "margin": 0.31,
+    "urgency": null,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000040375|TX-0000035570|TX-0000045390|TX-0000023981": {
+    "choice": "needs_review",
+    "margin": 0.22999999999999998,
+    "urgency": null,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000040517|TX-0000031953|TX-0000020700": {
+    "choice": "needs_review",
+    "margin": 0.36000000000000004,
+    "urgency": null,
+    "ms": 130,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000041078|TX-0000035856|TX-0000010965": {
+    "choice": "likely_ring",
+    "margin": 0.14,
+    "urgency": null,
+    "ms": 126,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000041588|TX-0000033381|TX-0000028756|TX-0000048345": {
+    "choice": "needs_review",
+    "margin": 0.34,
+    "urgency": null,
+    "ms": 140,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000041823|TX-0000046755|TX-0000004175": {
+    "choice": "needs_review",
+    "margin": 0.03999999999999998,
+    "urgency": null,
+    "ms": 148,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000041590|TX-0000030507|TX-0000006513|TX-0000019232": {
+    "choice": "likely_ring",
+    "margin": 0.27999999999999997,
+    "urgency": null,
+    "ms": 188,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000042007|TX-0000025440|TX-0000026061|TX-0000020938": {
+    "choice": "needs_review",
+    "margin": 0.25,
+    "urgency": null,
+    "ms": 143,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000042180|TX-0000002846|TX-0000011116": {
+    "choice": "needs_review",
+    "margin": 0.14,
+    "urgency": null,
+    "ms": 152,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000042222|TX-0000045942|TX-0000003468|TX-0000009712": {
+    "choice": "needs_review",
+    "margin": 0.39,
+    "urgency": null,
+    "ms": 138,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000043212|TX-0000030134|TX-0000033578|TX-0000011302": {
+    "choice": "needs_review",
+    "margin": 0.48,
+    "urgency": null,
+    "ms": 124,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000043291|TX-0000006963|TX-0000027542|TX-0000037303": {
+    "choice": "needs_review",
+    "margin": 0.10000000000000003,
+    "urgency": null,
+    "ms": 129,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000043548|TX-0000048111|TX-0000042677|TX-0000023849": {
+    "choice": "needs_review",
+    "margin": 0.18999999999999995,
+    "urgency": null,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000046753|TX-0000015999|TX-0000016459": {
+    "choice": "needs_review",
+    "margin": 0.14000000000000007,
+    "urgency": null,
+    "ms": 155,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000046988|TX-0000027446|TX-0000002449|TX-0000036483": {
+    "choice": "needs_review",
+    "margin": 0.08000000000000002,
+    "urgency": null,
+    "ms": 140,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000046898|TX-0000044276|TX-0000041919|TX-0000012110": {
+    "choice": "needs_review",
+    "margin": 0.06,
+    "urgency": null,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000047595|TX-0000003599|TX-0000002302|TX-0000039910": {
+    "choice": "needs_review",
+    "margin": 0.36000000000000004,
+    "urgency": null,
+    "ms": 153,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000048098|TX-0000041866|TX-0000040851": {
+    "choice": "needs_review",
+    "margin": 0.4,
+    "urgency": null,
+    "ms": 131,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000048444|TX-0000033602|TX-0000034958|TX-0000008380": {
+    "choice": "likely_ring",
+    "margin": 0.10000000000000003,
+    "urgency": null,
+    "ms": 156,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000048960|TX-0000037508|TX-0000047808": {
+    "choice": "likely_ring",
+    "margin": 0.26,
+    "urgency": null,
+    "ms": 152,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000049220|TX-0000048721|TX-0000004157|TX-0000010188": {
+    "choice": "needs_review",
+    "margin": 0.07,
+    "urgency": null,
+    "ms": 148,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000049608|TX-0000037611|TX-0000026879|TX-0000023021": {
+    "choice": "needs_review",
+    "margin": 0.26,
+    "urgency": null,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "bare|TX-0000050065|TX-0000042918|TX-0000013558|TX-0000006749": {
+    "choice": "needs_review",
+    "margin": 0.33,
+    "urgency": null,
+    "ms": 157,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000000819|TX-0000049722|TX-0000024598|TX-0000049246": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.02,
+    "ms": 215,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000001234|TX-0000046484|TX-0000036957|TX-0000003113": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8799999999999999,
+    "urgency": 0.41,
+    "ms": 240,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000000750|TX-0000007380|TX-0000007903|TX-0000044702": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 1.99,
+    "ms": 270,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000001498|TX-0000048850|TX-0000031575|TX-0000040157": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 287,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000002244|TX-0000005038|TX-0000038987": {
+    "choice": "needs_review",
+    "margin": 1.0,
+    "urgency": 1.02,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000004249|TX-0000004347|TX-0000045963": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.06,
+    "ms": 135,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000004323|TX-0000006040|TX-0000032187|TX-0000026387": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 155,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000004287|TX-0000048315|TX-0000002639|TX-0000021649": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.0,
+    "ms": 174,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000006349|TX-0000030025|TX-0000050070|TX-0000017591": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 132,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000004850|TX-0000047323|TX-0000028644|TX-0000008404": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.03,
+    "ms": 151,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000007744|TX-0000049684|TX-0000014396|TX-0000050245": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.12,
+    "ms": 153,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000006738|TX-0000032160|TX-0000002518": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 1.99,
+    "ms": 160,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000008223|TX-0000001419|TX-0000034467|TX-0000014264": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000008490|TX-0000040628|TX-0000039027|TX-0000046150": {
+    "choice": "coincidental_cycle",
+    "margin": 0.9199999999999999,
+    "urgency": 0.11,
+    "ms": 148,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000008557|TX-0000016326|TX-0000004441": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.03,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000009217|TX-0000027956|TX-0000028902|TX-0000002824": {
+    "choice": "coincidental_cycle",
+    "margin": 0.94,
+    "urgency": 0.02,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000009496|TX-0000035014|TX-0000030142": {
+    "choice": "needs_review",
+    "margin": 1.0,
+    "urgency": 1.0,
+    "ms": 168,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000009843|TX-0000030134|TX-0000024477|TX-0000023696": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8799999999999999,
+    "urgency": 0.12,
+    "ms": 177,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000011541|TX-0000047774|TX-0000047152": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.04,
+    "ms": 157,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000010986|TX-0000017266|TX-0000014390|TX-0000015327": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 160,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000012194|TX-0000026048|TX-0000035938|TX-0000044402": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000012535|TX-0000017282|TX-0000024783|TX-0000022759": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 151,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000013105|TX-0000008139|TX-0000024942|TX-0000009616": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 149,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000013988|TX-0000024460|TX-0000020282|TX-0000011428": {
+    "choice": "likely_ring",
+    "margin": 0.98,
+    "urgency": 2.0,
+    "ms": 152,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000014029|TX-0000003689|TX-0000008704": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000014089|TX-0000040384|TX-0000011453|TX-0000008219": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.02,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000014178|TX-0000030844|TX-0000050029": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.03,
+    "ms": 152,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000014568|TX-0000037343|TX-0000046145|TX-0000042074": {
+    "choice": "coincidental_cycle",
+    "margin": 0.94,
+    "urgency": 0.1,
+    "ms": 172,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000014663|TX-0000026017|TX-0000000329|TX-0000004195": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 145,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000014712|TX-0000001338|TX-0000015412|TX-0000016274": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000017003|TX-0000027576|TX-0000026061|TX-0000026570": {
+    "choice": "coincidental_cycle",
+    "margin": 0.96,
+    "urgency": 0.01,
+    "ms": 160,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000017350|TX-0000030640|TX-0000030013|TX-0000015273": {
+    "choice": "likely_ring",
+    "margin": 0.98,
+    "urgency": 2.0,
+    "ms": 175,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000017406|TX-0000038620|TX-0000024574|TX-0000009554": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 162,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000017798|TX-0000047867|TX-0000006904": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.06,
+    "ms": 168,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000017861|TX-0000008441|TX-0000047081": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000018135|TX-0000033518|TX-0000013105|TX-0000020588": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.02,
+    "ms": 133,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000018206|TX-0000019005|TX-0000041450|TX-0000018846": {
+    "choice": "coincidental_cycle",
+    "margin": 0.96,
+    "urgency": 0.13,
+    "ms": 167,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000019076|TX-0000040804|TX-0000023683|TX-0000025574": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 157,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000020235|TX-0000048274|TX-0000026101|TX-0000020166": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 173,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000020665|TX-0000040064|TX-0000050260|TX-0000033652": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 171,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000020712|TX-0000025337|TX-0000033213|TX-0000049080": {
+    "choice": "likely_ring",
+    "margin": 0.98,
+    "urgency": 1.99,
+    "ms": 165,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000021037|TX-0000042334|TX-0000048402|TX-0000014583": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 167,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000021969|TX-0000048396|TX-0000004423": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.0,
+    "ms": 145,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000021877|TX-0000020878|TX-0000041287": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 177,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000022101|TX-0000016319|TX-0000006031|TX-0000032994": {
+    "choice": "coincidental_cycle",
+    "margin": 0.94,
+    "urgency": 0.21,
+    "ms": 133,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000022125|TX-0000025595|TX-0000033069": {
+    "choice": "coincidental_cycle",
+    "margin": 0.94,
+    "urgency": 0.24,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000022255|TX-0000029095|TX-0000041637|TX-0000004223": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.03,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000022636|TX-0000016368|TX-0000013153|TX-0000014085": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 134,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000023388|TX-0000012843|TX-0000044797": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 158,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000024111|TX-0000031620|TX-0000043886|TX-0000006182": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 151,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000025985|TX-0000046128|TX-0000023229|TX-0000034067": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 156,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000026091|TX-0000044504|TX-0000043189|TX-0000030074": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 153,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000026186|TX-0000023229|TX-0000002971|TX-0000043377": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.02,
+    "ms": 142,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000026192|TX-0000010630|TX-0000004892|TX-0000022688": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.02,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000026217|TX-0000036444|TX-0000018682|TX-0000010742": {
+    "choice": "likely_ring",
+    "margin": 0.94,
+    "urgency": 2.0,
+    "ms": 144,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000026354|TX-0000001231|TX-0000002536|TX-0000034170": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.02,
+    "ms": 160,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000026969|TX-0000046018|TX-0000002971|TX-0000043375": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8400000000000001,
+    "urgency": 0.4,
+    "ms": 171,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000027932|TX-0000048098|TX-0000037862": {
+    "choice": "coincidental_cycle",
+    "margin": 0.96,
+    "urgency": 0.06,
+    "ms": 161,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000029569|TX-0000013417|TX-0000020407|TX-0000037865": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.03,
+    "ms": 148,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000029066|TX-0000014264|TX-0000032205|TX-0000014248": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 168,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000030069|TX-0000003996|TX-0000011527|TX-0000038881": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 165,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000030249|TX-0000017615|TX-0000002847": {
+    "choice": "likely_ring",
+    "margin": 0.98,
+    "urgency": 2.0,
+    "ms": 161,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000030804|TX-0000038623|TX-0000035133|TX-0000022830": {
+    "choice": "needs_review",
+    "margin": 0.76,
+    "urgency": 1.56,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000030409|TX-0000013856|TX-0000013007|TX-0000013990": {
+    "choice": "coincidental_cycle",
+    "margin": 0.6300000000000001,
+    "urgency": 0.3,
+    "ms": 166,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000031653|TX-0000045388|TX-0000046923|TX-0000010875": {
+    "choice": "likely_ring",
+    "margin": 0.96,
+    "urgency": 1.99,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000032180|TX-0000045564|TX-0000019616|TX-0000025051": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 155,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000032445|TX-0000014385|TX-0000008455": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.04,
+    "ms": 153,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000033889|TX-0000038906|TX-0000000835|TX-0000000748": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000034454|TX-0000016107|TX-0000017700|TX-0000015725": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8999999999999999,
+    "urgency": 0.33,
+    "ms": 166,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000036423|TX-0000042036|TX-0000035104|TX-0000012785": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.03,
+    "ms": 153,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000037343|TX-0000031817|TX-0000012610": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.05,
+    "ms": 146,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000037482|TX-0000028870|TX-0000034622|TX-0000004051": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8799999999999999,
+    "urgency": 0.09,
+    "ms": 133,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000037943|TX-0000015412|TX-0000016274": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 1.98,
+    "ms": 141,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000038780|TX-0000043815|TX-0000043671|TX-0000037708": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8999999999999999,
+    "urgency": 0.27,
+    "ms": 157,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000038780|TX-0000048320|TX-0000011460|TX-0000023326": {
+    "choice": "likely_ring",
+    "margin": 0.98,
+    "urgency": 1.99,
+    "ms": 151,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000038899|TX-0000015632|TX-0000011106|TX-0000044493": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8999999999999999,
+    "urgency": 0.39,
+    "ms": 165,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000039059|TX-0000012196|TX-0000048900|TX-0000036483": {
+    "choice": "likely_ring",
+    "margin": 0.98,
+    "urgency": 1.99,
+    "ms": 150,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000040375|TX-0000035570|TX-0000045390|TX-0000023981": {
+    "choice": "coincidental_cycle",
+    "margin": 0.94,
+    "urgency": 0.05,
+    "ms": 137,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000040517|TX-0000031953|TX-0000020700": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.0,
+    "ms": 176,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000039654|TX-0000046187|TX-0000034725|TX-0000000123": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 234,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000041078|TX-0000035856|TX-0000010965": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 2.0,
+    "ms": 135,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000041588|TX-0000033381|TX-0000028756|TX-0000048345": {
+    "choice": "coincidental_cycle",
+    "margin": 0.8999999999999999,
+    "urgency": 0.41,
+    "ms": 182,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000041590|TX-0000030507|TX-0000006513|TX-0000019232": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 1.99,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000041823|TX-0000046755|TX-0000004175": {
+    "choice": "likely_ring",
+    "margin": 0.94,
+    "urgency": 1.99,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000042007|TX-0000025440|TX-0000026061|TX-0000020938": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.04,
+    "ms": 157,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000042180|TX-0000002846|TX-0000011116": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.23,
+    "ms": 167,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000042222|TX-0000045942|TX-0000003468|TX-0000009712": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.0,
+    "ms": 142,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000043291|TX-0000006963|TX-0000027542|TX-0000037303": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 163,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000043212|TX-0000030134|TX-0000033578|TX-0000011302": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.03,
+    "ms": 166,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000043548|TX-0000048111|TX-0000042677|TX-0000023849": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.03,
+    "ms": 154,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000046753|TX-0000015999|TX-0000016459": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 183,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000046988|TX-0000027446|TX-0000002449|TX-0000036483": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 159,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000046898|TX-0000044276|TX-0000041919|TX-0000012110": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.02,
+    "ms": 179,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000047595|TX-0000003599|TX-0000002302|TX-0000039910": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 169,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000048098|TX-0000041866|TX-0000040851": {
+    "choice": "coincidental_cycle",
+    "margin": 0.7,
+    "urgency": 0.39,
+    "ms": 184,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000048444|TX-0000033602|TX-0000034958|TX-0000008380": {
+    "choice": "needs_review",
+    "margin": 1.0,
+    "urgency": 1.0,
+    "ms": 158,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000048960|TX-0000037508|TX-0000047808": {
+    "choice": "likely_ring",
+    "margin": 1.0,
+    "urgency": 1.99,
+    "ms": 178,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000049220|TX-0000048721|TX-0000004157|TX-0000010188": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.12,
+    "ms": 171,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000049608|TX-0000037611|TX-0000026879|TX-0000023021": {
+    "choice": "coincidental_cycle",
+    "margin": 0.98,
+    "urgency": 0.03,
+    "ms": 151,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  },
+  "guided|TX-0000050065|TX-0000042918|TX-0000013558|TX-0000006749": {
+    "choice": "coincidental_cycle",
+    "margin": 1.0,
+    "urgency": 0.01,
+    "ms": 172,
+    "error": null,
+    "recorded_with": "jev-1.13.0"
+  }
+}
